@@ -1,4 +1,4 @@
-# Java Banking System Application
+# BANK-MANAGEMANT-SYSTEM
 # Overview
 
 This is a simple Bank Management System implemented in Java. It allows users to perform basic banking operations such as creating accounts, depositing money, withdrawing money, displaying account details, and searching for accounts. The application uses object-oriented programming concepts, including inheritance, abstraction, and method overriding.
