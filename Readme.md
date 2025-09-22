@@ -84,7 +84,7 @@ Withdraw money
 
 Exit
 
-How to Run the Program
+# How to Run the Program
 
 Compile the program:
 
@@ -98,7 +98,7 @@ java ExBank
 
 Follow the on-screen prompts to create accounts and perform transactions.
 
-Sample Output
+# Sample Output
 How Many Customer U Want to Input : 2
 Enter Account No: 101
 Enter Name: John
@@ -126,7 +126,7 @@ Amount successfully deposited at 2025/09/22 14:25:10
 Ur Choice : 5
 Good Bye..
 
-Notes
+# Notes
 
 Ensure the account number is unique for each account.
 
@@ -134,7 +134,7 @@ Transaction date and time are displayed using SimpleDateFormat.
 
 The application does not persist data to a file or database; all data is stored in memory during runtime.
 
-Future Enhancements
+# Future Enhancements
 
 Add file handling or database integration to store account data permanently.
 
